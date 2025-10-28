@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Typography */
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #223440;
+  background-color: #7890BF;
+}
+
+.font-base h1{
+    font-weight: 500;
+    margin: 0; 
+    color: #1e293b; 
+    font-size: 1.5rem; 
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+.header{
+    background-color: #375082;
+    width: 100%;
+    height: 70px;
+    /* Flexbox для розміщення елементів поруч */
+    display: flex; 
+    align-items: center; /* Вертикальне центрування */
+    gap: 15px; /* Простір між фото та текстом */
+      box-shadow: 
+        /* 0 - зміщення по X */
+        0px 
+        /* 4px - зміщення по Y (легке падіння вниз) */
+        4px 
+        /* 8px - радіус розмиття */
+        8px 
+        /* rgba(0, 0, 0, 0.2) - колір тіні (чорний з 20% прозорістю) */
+        rgba(0, 0, 0, 0.2); 
+}
+
+
+.logo{
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    margin-left: 20px;
+    border-radius: 50%; 
+    align-items: center; 
+
+}
+
+.logo_name {
+  /* 1. КЛЮЧОВЕ: Вмикаємо Flexbox */
+  display: flex; 
+  
+  /* 2. Вертикальне центрування: вирівнює зображення та текст по середині */
+  align-items: center; 
+  
+ 
+}
+
+.logo_name h1 {
+  /* text-slate-900 (темний колір) */
+  color: #F2F2F2; 
+  font-size: 1.5rem; 
+  font-weight: 500;
+  
+  /* Важливо: прибираємо стандартний зовнішній відступ h1, щоб не порушувати вертикальне центрування */
+  margin: 0; 
+}
+.cards{
+    width: 1100px;
+    box-sizing: border-box; 
+    background-color:#F2F2F2;
+    margin: 20px auto; 
+    border-radius: 12px; 
+    align-items: center; 
+    box-shadow: 
+        /* 0 - зміщення по X */
+        0px 
+        /* 4px - зміщення по Y (легке падіння вниз) */
+        4px 
+        /* 8px - радіус розмиття */
+        8px 
+        /* rgba(0, 0, 0, 0.2) - колір тіні (чорний з 20% прозорістю) */
+        rgba(0, 0, 0, 0.2); 
+}
+.cards h1{
+    font-weight: 500;
+    padding: 15px;
+    background-color: #d2d8d9; 
+    font-size: 1.5rem; 
+    border-radius: 12px; 
+
+}
+.cards p{
+    font-weight: 500;
+    padding: 15px;
+    
+     
+}
+
+/* Кнопка стилізована під загальну палітру (Header: #7890BF) */
+.external-link-button {
+
+    /* Робимо його блочним елементом, щоб задати розміри */
+    display: inline-block; 
+    
+    /* Основні стилі кнопки */
+    padding: 10px 20px;
+    
+    /* Використовуємо колір хедеру */
+    background-color: #375082;
+; 
+    
+    /* Використовуємо темний колір тексту з вашої палітри */
+    color: #F2F2F2; 
+    
+    text-align: center;
+    text-decoration: none; /* Видаляємо стандартне підкреслення посилання */
+    font-weight: 500; /* Відповідає font-weight в інших елементах */
+    
+    /* Додаємо заокруглення та тінь (ті ж параметри, що у вас вже були) */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Переходи для плавного ефекту */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    border: 0.5px solid #F2F2F2; 
+    text-align: right; 
+
+}
+
+.external-link-button:hover {
+    /* Трохи темніший відтінок #7890BF для ефекту наведення */
+    background-color: #61779F; 
+    
+    /* Більш виражена тінь при наведенні */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.form-font{
+    font-weight: 100;
+    margin: 0; 
+    color:  #8f8f8f;  
+}
